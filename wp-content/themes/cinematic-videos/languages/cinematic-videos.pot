@@ -1,0 +1,1032 @@
+# Copyright (C) 2025 TheMagnifico52
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Cinematic Videos 0.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/cinematic-videos\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-04-09T00:53:03+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: cinematic-videos\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Cinematic Videos"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.themagnifico.net/products/free-video-wordpress-theme"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Cinematic Videos is a specialized WordPress theme designed to showcase video content in a visually stunning and engaging manner. Tailored for video portfolios, showreels, and cinematic demos, it provides a sleek platform to highlight video projects, including independent films, video testimonials, and client videos. The theme’s visual elements are crafted to enhance video presentations. It features a clean, modern layout with high-resolution display options to ensure videos are presented in their best light. The design includes customizable video backdrops and integrated video effects, allowing users to tailor the visual experience to match their brand and content style. With support for video transitions and animations, the theme offers a dynamic way to engage viewers and make video content stand out. Additionally, the theme is compatible with popular video editing software like After Effects, Premiere Pro, and Final Cut Pro, making it a versatile tool for video content creators. The inclusion of features like video intros, outros, and captions further enhances its usability, providing a comprehensive solution for video marketing campaigns, video ads, and viral videos. Whether you’re creating content for a professional portfolio or an interactive marketing campaign, the Cinematic Videos WordPress Theme delivers the functionality and aesthetic appeal needed to make an impact."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "TheMagnifico52"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.themagnifico.net/"
+msgstr ""
+
+#: 404.php:16
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:19
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:32
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:37
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:53
+#: comments.php:67
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:55
+#: comments.php:69
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:56
+#: comments.php:70
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:80
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:22
+#: footer.php:39
+msgid "About Us"
+msgstr ""
+
+#: footer.php:24
+msgid "Nam malesuada nulla nisi, ut faucibus magna congue nec. Ut libero tortor, tempus at auctor in, molestie at nisi. In enim ligula, consequat eu feugiat a."
+msgstr ""
+
+#: footer.php:34
+msgid "Useful Links"
+msgstr ""
+
+#: footer.php:36
+#: functions.php:827
+msgid "Home"
+msgstr ""
+
+#: footer.php:37
+msgid "Tournaments"
+msgstr ""
+
+#: footer.php:38
+msgid "Reviews"
+msgstr ""
+
+#: footer.php:49
+msgid "Information"
+msgstr ""
+
+#: footer.php:51
+msgid "FAQ"
+msgstr ""
+
+#: footer.php:52
+msgid "Site Maps"
+msgstr ""
+
+#: footer.php:53
+msgid "Privacy Policy"
+msgstr ""
+
+#: footer.php:54
+msgid "Contact Us"
+msgstr ""
+
+#: footer.php:64
+msgid "Get In Touch"
+msgstr ""
+
+#: footer.php:66
+msgid "Via Carlo Montù 78"
+msgstr ""
+
+#: footer.php:66
+msgid "22021 Bellagio CO, Italy"
+msgstr ""
+
+#: footer.php:67
+msgid "+11 6254 7855"
+msgstr ""
+
+#: footer.php:68
+msgid "support@example.com"
+msgstr ""
+
+#. translators: %s: CMS name, i.e. WordPress.
+#: footer.php:82
+msgid "Proudly powered by %s"
+msgstr ""
+
+#. translators: 1: Theme name,
+#: footer.php:91
+msgid " %1$s "
+msgstr ""
+
+#. translators: 1: Theme author.
+#: footer.php:96
+msgid "by %1$s."
+msgstr ""
+
+#: footer.php:105
+msgid "TOP"
+msgstr ""
+
+#: functions.php:40
+msgid "Primary"
+msgstr ""
+
+#: functions.php:41
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:84
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:86
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:94
+msgid "Footer Column 1"
+msgstr ""
+
+#: functions.php:104
+msgid "Footer Column 2"
+msgstr ""
+
+#: functions.php:114
+msgid "Footer Column 3"
+msgstr ""
+
+#: functions.php:384
+msgid "https://wordpress.org/support/theme/cinematic-videos/"
+msgstr ""
+
+#: functions.php:387
+msgid "https://wordpress.org/support/theme/cinematic-videos/reviews/"
+msgstr ""
+
+#: functions.php:390
+msgid "https://demo.themagnifico.net/cinematic-videos/"
+msgstr ""
+
+#: functions.php:393
+msgid "https://www.themagnifico.net/products/cinematic-wordpress-theme"
+msgstr ""
+
+#: functions.php:396
+msgid "https://demo.themagnifico.net/eard/wathiqa/cinematic-videos-pro-doc/"
+msgstr ""
+
+#: functions.php:399
+msgid "https://demo.themagnifico.net/eard/wathiqa/cinematic-videos-free-doc/"
+msgstr ""
+
+#: functions.php:407
+msgid "Theme Options"
+msgstr ""
+
+#: functions.php:407
+msgid " Theme Options"
+msgstr ""
+
+#: functions.php:417
+msgid "Welcome To "
+msgstr ""
+
+#: functions.php:422
+msgid "Instant Demo Setup"
+msgstr ""
+
+#: functions.php:423
+msgid "Import your entire demo content in just one click, including pages, posts, and design elements for a quick setup."
+msgstr ""
+
+#: functions.php:425
+#: functions.php:645
+msgid "Start Demo Import"
+msgstr ""
+
+#: functions.php:431
+msgid "Checkout Premium"
+msgstr ""
+
+#: functions.php:432
+msgid "Our premium theme comes with extended features like demo content import , responsive layouts etc."
+msgstr ""
+
+#: functions.php:434
+msgid "Get Premium"
+msgstr ""
+
+#: functions.php:440
+#: functions.php:443
+msgid "Contact Support"
+msgstr ""
+
+#: functions.php:441
+msgid "Thank you for trying Cinematic Videos , feel free to contact us for any support regarding our theme."
+msgstr ""
+
+#: functions.php:452
+#: functions.php:455
+msgid "Review"
+msgstr ""
+
+#: functions.php:453
+msgid "If You love Cinematic Videos theme then we would appreciate your review about our theme."
+msgstr ""
+
+#: functions.php:462
+#: functions.php:465
+msgid "Free Documentation"
+msgstr ""
+
+#: functions.php:463
+msgid "Our guide is available if you require any help configuring and setting up the theme. Easy and quick way to setup the theme."
+msgstr ""
+
+#: functions.php:473
+msgid "Free Vs Premium"
+msgstr ""
+
+#: functions.php:476
+msgid "Checkout Documentation"
+msgstr ""
+
+#: functions.php:479
+msgid "View Theme Demo"
+msgstr ""
+
+#: functions.php:487
+msgid "Theme Feature"
+msgstr ""
+
+#: functions.php:488
+msgid "Basic Version"
+msgstr ""
+
+#: functions.php:489
+msgid "Premium Version"
+msgstr ""
+
+#: functions.php:495
+msgid "Header Background Color"
+msgstr ""
+
+#: functions.php:500
+msgid "Custom Navigation Logo Or Text"
+msgstr ""
+
+#: functions.php:505
+msgid "Hide Logo Text"
+msgstr ""
+
+#: functions.php:511
+msgid "Premium Support"
+msgstr ""
+
+#: functions.php:516
+msgid "Fully SEO Optimized"
+msgstr ""
+
+#: functions.php:521
+msgid "Recent Posts Widget"
+msgstr ""
+
+#: functions.php:527
+msgid "Easy Google Fonts"
+msgstr ""
+
+#: functions.php:532
+msgid "Pagespeed Plugin"
+msgstr ""
+
+#: functions.php:537
+msgid "Only Show Header Image On Front Page"
+msgstr ""
+
+#: functions.php:542
+msgid "Show Header Everywhere"
+msgstr ""
+
+#: functions.php:547
+msgid "Custom Text On Header Image"
+msgstr ""
+
+#: functions.php:552
+msgid "Full Width (Hide Sidebar)"
+msgstr ""
+
+#: functions.php:557
+msgid "Only Show Upper Widgets On Front Page"
+msgstr ""
+
+#: functions.php:562
+msgid "Replace Copyright Text"
+msgstr ""
+
+#: functions.php:567
+msgid "Customize Upper Widgets Colors"
+msgstr ""
+
+#: functions.php:572
+msgid "Customize Navigation Color"
+msgstr ""
+
+#: functions.php:577
+msgid "Customize Post/Page Color"
+msgstr ""
+
+#: functions.php:582
+msgid "Customize Blog Feed Color"
+msgstr ""
+
+#: functions.php:587
+msgid "Customize Footer Color"
+msgstr ""
+
+#: functions.php:592
+msgid "Customize Sidebar Color"
+msgstr ""
+
+#: functions.php:597
+msgid "Customize Background Color"
+msgstr ""
+
+#: functions.php:602
+msgid "Importable Demo Content\t"
+msgstr ""
+
+#: functions.php:610
+msgid "Go Premium"
+msgstr ""
+
+#: functions.php:643
+msgid "Thank You For Choosing "
+msgstr ""
+
+#: functions.php:644
+msgid "Get Started With Theme By Clicking On Getting Started."
+msgstr ""
+
+#: functions.php:646
+msgid "Get started"
+msgstr ""
+
+#: functions.php:647
+msgid "Documentation"
+msgstr ""
+
+#: functions.php:650
+msgid "View Demo"
+msgstr ""
+
+#: functions.php:833
+msgid "About"
+msgstr ""
+
+#: functions.php:840
+msgid "Services"
+msgstr ""
+
+#: functions.php:847
+msgid "Gallery"
+msgstr ""
+
+#: functions.php:854
+msgid "Blog"
+msgstr ""
+
+#: functions.php:861
+msgid "Contact"
+msgstr ""
+
+#: header.php:42
+msgid "Skip to content"
+msgstr ""
+
+#: inc/customizer.php:14
+msgid "Cinematic Videos Pro"
+msgstr ""
+
+#: inc/customizer.php:17
+msgid "Buy Cinematic Videos Pro"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "GET PREMIUM"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "Enable Disable Title"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Enable Disable Tagline"
+msgstr ""
+
+#: inc/customizer.php:111
+msgid "General Settings"
+msgstr ""
+
+#: inc/customizer.php:120
+msgid "Site Width Layout"
+msgstr ""
+
+#: inc/customizer.php:124
+msgid "Full Width"
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "Wide Width"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Container Width"
+msgstr ""
+
+#: inc/customizer.php:135
+msgid "Show Theme Preloader"
+msgstr ""
+
+#: inc/customizer.php:147
+msgid "Preloader Type"
+msgstr ""
+
+#: inc/customizer.php:150
+msgid "Preloader 1"
+msgstr ""
+
+#: inc/customizer.php:151
+msgid "Preloader 2"
+msgstr ""
+
+#: inc/customizer.php:160
+msgid "Preloader Background Color"
+msgstr ""
+
+#: inc/customizer.php:170
+msgid "Preloader First Dot Color"
+msgstr ""
+
+#: inc/customizer.php:181
+msgid "Preloader Second Dot Color"
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Preloader Dot Color"
+msgstr ""
+
+#: inc/customizer.php:203
+msgid "Show Theme Scroll To Top"
+msgstr ""
+
+#: inc/customizer.php:217
+#: inc/customizer.php:626
+#: inc/customizer.php:1036
+#: inc/customizer.php:1052
+#: inc/customizer.php:1097
+msgid "Right"
+msgstr ""
+
+#: inc/customizer.php:218
+#: inc/customizer.php:624
+#: inc/customizer.php:1034
+#: inc/customizer.php:1050
+#: inc/customizer.php:1095
+msgid "Left"
+msgstr ""
+
+#: inc/customizer.php:219
+#: inc/customizer.php:625
+#: inc/customizer.php:1035
+#: inc/customizer.php:1051
+#: inc/customizer.php:1096
+msgid "Center"
+msgstr ""
+
+#: inc/customizer.php:228
+msgid "Scroll Top Background Color"
+msgstr ""
+
+#: inc/customizer.php:238
+msgid "Scroll Top Color"
+msgstr ""
+
+#: inc/customizer.php:248
+msgid "Scroll Top Font Size"
+msgstr ""
+
+#: inc/customizer.php:249
+msgid "Put in px"
+msgstr ""
+
+#: inc/customizer.php:259
+msgid "Scroll Top Border Radius"
+msgstr ""
+
+#: inc/customizer.php:260
+msgid "Put in %"
+msgstr ""
+
+#: inc/customizer.php:273
+msgid "Product per row"
+msgstr ""
+
+#: inc/customizer.php:288
+msgid "Product per page"
+msgstr ""
+
+#: inc/customizer.php:299
+msgid "Hide Shop Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:311
+msgid "Woocommerce Shop Page Sidebar"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/customizer.php:314
+#: inc/customizer.php:340
+msgid "Left Sidebar"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/customizer.php:315
+#: inc/customizer.php:341
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/customizer.php:325
+msgid "Hide Single Product Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:337
+msgid "Woocommerce Single Product Page Sidebar"
+msgstr ""
+
+#: inc/customizer.php:347
+msgid "Global Settings"
+msgstr ""
+
+#: inc/customizer.php:356
+msgid "Global Color"
+msgstr ""
+
+#: inc/customizer.php:463
+msgid "Heading Color"
+msgstr ""
+
+#: inc/customizer.php:475
+msgid "Heading Fonts"
+msgstr ""
+
+#: inc/customizer.php:485
+msgid "Heading Font Size"
+msgstr ""
+
+#: inc/customizer.php:497
+msgid "Paragraph Color"
+msgstr ""
+
+#: inc/customizer.php:509
+msgid "Paragraph Fonts"
+msgstr ""
+
+#: inc/customizer.php:519
+msgid "Paragraph Font Size"
+msgstr ""
+
+#: inc/customizer.php:527
+msgid "Header Settings"
+msgstr ""
+
+#: inc/customizer.php:535
+msgid "Phone Number"
+msgstr ""
+
+#: inc/customizer.php:543
+msgid "Menus Settings"
+msgstr ""
+
+#: inc/customizer.php:551
+msgid "Menu Font Size"
+msgstr ""
+
+#: inc/customizer.php:562
+msgid "Menu Text Transform"
+msgstr ""
+
+#: inc/customizer.php:564
+msgid "Uppercase"
+msgstr ""
+
+#: inc/customizer.php:565
+msgid "Capitalize"
+msgstr ""
+
+#: inc/customizer.php:566
+msgid "Lowercase"
+msgstr ""
+
+#: inc/customizer.php:577
+msgid "Menu Font Weight"
+msgstr ""
+
+#: inc/customizer.php:588
+msgid "Slider Settings"
+msgstr ""
+
+#: inc/customizer.php:596
+#: inc/customizer.php:700
+msgid "Show Slider"
+msgstr ""
+
+#: inc/customizer.php:609
+msgid "Select Slide Page"
+msgstr ""
+
+#: inc/customizer.php:610
+msgid "Slider image size (1400 x 600)"
+msgstr ""
+
+#: inc/customizer.php:622
+msgid "Slider Content Layout"
+msgstr ""
+
+#: inc/customizer.php:636
+msgid "Slider Excerpt Length"
+msgstr ""
+
+#: inc/customizer.php:651
+msgid "Counter Box Heading 1"
+msgstr ""
+
+#: inc/customizer.php:662
+msgid "Counter Box Content 1"
+msgstr ""
+
+#: inc/customizer.php:673
+msgid "Counter Box Heading 2"
+msgstr ""
+
+#: inc/customizer.php:684
+msgid "Counter Box Content 2"
+msgstr ""
+
+#: inc/customizer.php:692
+msgid "About Us Option"
+msgstr ""
+
+#: inc/customizer.php:712
+msgid "About Us Left Image "
+msgstr ""
+
+#: inc/customizer.php:722
+msgid "Image Content"
+msgstr ""
+
+#: inc/customizer.php:733
+msgid "Short Heading"
+msgstr ""
+
+#: inc/customizer.php:744
+msgid "Main Heading"
+msgstr ""
+
+#: inc/customizer.php:755
+msgid "Main Content"
+msgstr ""
+
+#: inc/customizer.php:768
+msgid "Featured Heading"
+msgstr ""
+
+#: inc/customizer.php:780
+msgid "Button Text"
+msgstr ""
+
+#: inc/customizer.php:791
+msgid "Button Url"
+msgstr ""
+
+#: inc/customizer.php:799
+msgid "Post Settings"
+msgstr ""
+
+#: inc/customizer.php:809
+msgid "Enable Post Page Title"
+msgstr ""
+
+#: inc/customizer.php:811
+msgid "Check this box to enable title on post page."
+msgstr ""
+
+#: inc/customizer.php:820
+msgid "Enable Post Page Content"
+msgstr ""
+
+#: inc/customizer.php:822
+msgid "Check this box to enable content on post page."
+msgstr ""
+
+#: inc/customizer.php:830
+msgid "Post Page Excerpt Length"
+msgstr ""
+
+#: inc/customizer.php:846
+msgid "Post Page Excerpt Suffix"
+msgstr ""
+
+#: inc/customizer.php:848
+msgid "For Ex. [...], etc"
+msgstr ""
+
+#: inc/customizer.php:858
+msgid "No. of Posts per row"
+msgstr ""
+
+#: inc/customizer.php:860
+msgid "One"
+msgstr ""
+
+#: inc/customizer.php:861
+msgid "Two"
+msgstr ""
+
+#: inc/customizer.php:862
+msgid "Three"
+msgstr ""
+
+#: inc/customizer.php:872
+msgid "Enable Post Page Pagination"
+msgstr ""
+
+#: inc/customizer.php:874
+msgid "Check this box to enable pagination on post page."
+msgstr ""
+
+#: inc/customizer.php:884
+msgid "Post Pagination Type"
+msgstr ""
+
+#: inc/customizer.php:886
+msgid "Numeric"
+msgstr ""
+
+#: inc/customizer.php:887
+msgid "Older/Newer Posts"
+msgstr ""
+
+#: inc/customizer.php:898
+msgid "Post Page Sidebar Position"
+msgstr ""
+
+#: inc/customizer.php:900
+#: inc/customizer.php:969
+#: inc/customizer.php:990
+msgid "Right Side"
+msgstr ""
+
+#: inc/customizer.php:901
+#: inc/customizer.php:970
+#: inc/customizer.php:991
+msgid "Left Side"
+msgstr ""
+
+#: inc/customizer.php:912
+msgid "Single Post Page Image Border Radius"
+msgstr ""
+
+#: inc/customizer.php:928
+msgid "Single Post Page Image Box Shadow"
+msgstr ""
+
+#: inc/customizer.php:944
+msgid "Enable Single Post Page Content"
+msgstr ""
+
+#: inc/customizer.php:946
+#: inc/customizer.php:957
+msgid "Check this box to enable content on single post page."
+msgstr ""
+
+#: inc/customizer.php:955
+msgid "Enable Single Post Page Tag"
+msgstr ""
+
+#: inc/customizer.php:967
+msgid "Single Post Sidebar Position"
+msgstr ""
+
+#: inc/customizer.php:976
+msgid "Page Settings"
+msgstr ""
+
+#: inc/customizer.php:987
+msgid "Single Page Sidebar Position"
+msgstr ""
+
+#: inc/customizer.php:989
+msgid "No Sidebar"
+msgstr ""
+
+#: inc/customizer.php:997
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:1005
+msgid "Footer Background Image"
+msgstr ""
+
+#: inc/customizer.php:1016
+msgid "Footer Background Image Position"
+msgstr ""
+
+#: inc/customizer.php:1018
+msgid "fixed"
+msgstr ""
+
+#: inc/customizer.php:1019
+msgid "scroll"
+msgstr ""
+
+#: inc/customizer.php:1031
+msgid "Footer Widget Heading Alignment"
+msgstr ""
+
+#: inc/customizer.php:1047
+msgid "Footer Widget Content Alignment"
+msgstr ""
+
+#: inc/customizer.php:1061
+msgid "Footer Background Color"
+msgstr ""
+
+#: inc/customizer.php:1071
+msgid "Footer Content Color"
+msgstr ""
+
+#: inc/customizer.php:1080
+msgid "Replace the footer text"
+msgstr ""
+
+#: inc/customizer.php:1092
+msgid "Copyright Content Alignment"
+msgstr ""
+
+#: inc/customizer.php:1106
+msgid "Copyright Text Color"
+msgstr ""
+
+#: inc/customizer.php:1118
+msgid "Customizer Options"
+msgstr ""
+
+#. translators: %s: post date
+#. translators: %s: post author
+#: inc/template-tags.php:27
+#: inc/template-tags.php:33
+msgid "<span class=\"screen-reader-text\">Posted on</span> %s"
+msgstr ""
+
+#. translators: %s: post title
+#: inc/template-tags.php:42
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: inc/template-tags.php:141
+msgid "Pingback:"
+msgstr ""
+
+#: inc/template-tags.php:142
+#: inc/template-tags.php:162
+msgid "Edit"
+msgstr ""
+
+#: inc/template-tags.php:167
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#. Template Name of the theme
+msgid "Home Template"
+msgstr ""
+
+#: page-template/home-template.php:44
+#: template-parts/content-audio.php:47
+#: template-parts/content-gallery.php:38
+#: template-parts/content-image.php:28
+#: template-parts/content-search.php:21
+#: template-parts/content-video.php:49
+#: template-parts/content.php:28
+msgid "Read More"
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:23
+msgid "Search Results for: %s"
+msgstr ""
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr ""
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:13
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: template-parts/content-audio.php:40
+#: template-parts/content-gallery.php:28
+#: template-parts/content-image.php:18
+#: template-parts/content-search.php:15
+#: template-parts/content-single.php:22
+#: template-parts/content-video.php:39
+#: template-parts/content.php:18
+msgid "BY"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:23
+#: template-parts/content-single.php:42
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-page.php:35
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-single.php:31
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: template-parts/navigation/nav.php:14
+msgid "Top Menu"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:51
+msgid "Your order"
+msgstr ""

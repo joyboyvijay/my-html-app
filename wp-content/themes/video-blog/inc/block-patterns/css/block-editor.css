@@ -1,0 +1,8 @@
+.post-section h2, .blog-section h3, .blog-section .block-editor-block-list__block {
+	font-family: 'Josefin Sans', sans-serif !important;
+	margin-top: 0 !important;
+	margin-bottom: 0 !important;
+}
+.playlist-box h2{
+	color: #fff !important;
+}

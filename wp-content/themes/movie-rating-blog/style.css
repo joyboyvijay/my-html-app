@@ -1,0 +1,34 @@
+/*
+Theme Name: Movie Rating Blog
+Theme URI: https://www.misbahwp.com/products/movie-rating-blog
+Author: misbahwp
+Author URI: https://www.misbahwp.com/
+Description: Movie Rating Blog is a modern, SEO-supercharged WordPress theme created for film bloggers, review platforms, and entertainment news outlets. Leveraging fast load speeds and clean code, it facilitates high rankings for “movie review WordPress theme” and “film blog template.” The theme’s rating systems, featured review widgets, and multimedia galleries let you publish engaging analysis and build an active audience. Schema markup and optimized headings help Google display your posts as rich results, increasing clicks. Flexible layouts support video embeds, top picks sections, and intuitive comment systems for community interaction. Mobile-responsive design ensures content reaches readers anywhere, while translation and RTL compatibility widen your reach across fan groups. Calls to action and social sharing modules encourage more engagement and shares. Professional yet approachable, Movie Rating Blog is perfect for critics and creators who want a site that’s both visually exciting and easy to find in search.
+Version: 1.1.2
+Requires at least: 6.0
+Tested up to: 6.9
+Requires PHP: 5.6
+License: GPLv3 or later
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: movie-rating-blog
+Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, threaded-comments, wide-blocks, block-styles, blog, photography, entertainment
+
+Movie Rating Blog WordPress Theme, Copyright 2025 misbahwp
+Movie Rating Blog is distributed under the terms of the GNU General Public License v3
+*/
+
+.wp-block-woocommerce-customer-account a:after {
+  content: "";
+  position: absolute;
+  background: url(./assets/images/account.png);
+  width: 15px;
+  height: 15px;
+  top: 3px;
+  left: 0px;
+  right: 0px;
+  margin: 0 auto;
+  background-size: 100% 100%;
+}
+.header-search input#wp-block-search__input-2::placeholder{
+  color: #fff !important;
+}
